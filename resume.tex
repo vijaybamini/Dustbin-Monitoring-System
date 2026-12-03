@@ -1,0 +1,282 @@
+%-------------------------
+% Resume in Latex
+% Author
+% License : MIT
+%------------------------
+
+%---- Required Packages and Functions ----
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{latexsym}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{ragged2e}
+\usepackage[empty]{fullpage}
+\usepackage{wrapfig}
+\usepackage{lipsum}
+\usepackage{tabularx}
+\usepackage{titlesec}
+\usepackage{geometry}
+\usepackage{marvosym}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{cfr-lm}
+\usepackage[T1]{fontenc}
+\setlength{\multicolsep}{0pt} 
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\geometry{left=1.4cm, top=0.8cm, right=1.2cm, bottom=1cm}
+% Adjust margins
+%\addtolength{\oddsidemargin}{-0.5in}
+%\addtolength{\evensidemargin}{-0.5in}
+%\addtolength{\textwidth}{1in}
+\usepackage[most]{tcolorbox}
+\tcbset{
+	frame code={}
+	center title,
+	left=0pt,
+	right=0pt,
+	top=0pt,
+	bottom=0pt,
+	colback=gray!20,
+	colframe=white,
+	width=\dimexpr\textwidth\relax,
+	enlarge left by=-2mm,
+	boxsep=4pt,
+	arc=0pt,outer arc=0pt,
+}
+
+\urlstyle{same}
+
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-7pt}]
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[2]{
+  \item{
+    \textbf{#1}{\hspace{0.5mm}#2 \vspace{-0.5mm}}
+  }
+}
+
+\newcommand{\resumePOR}[3]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1}\hspace{0.3mm}#2 & \textit{\small{#3}} 
+    \end{tabular*}
+    \vspace{-2mm}
+}
+
+\newcommand{\resumeSubheading}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#4}} \\
+        \textit{\footnotesize{#3}} &  \footnotesize{#2}\\
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeProject}[4]{
+\vspace{0.5mm}\item
+    \begin{tabular*}{0.98\textwidth}[t]{l@{\extracolsep{\fill}}r}
+        \textbf{#1} & \textit{\footnotesize{#3}} \\
+        \footnotesize{\textit{#2}} & \footnotesize{#4}
+    \end{tabular*}
+    \vspace{-2.4mm}
+}
+
+\newcommand{\resumeSubItem}[2]{\resumeItem{#1}{#2}\vspace{-4pt}}
+
+% \renewcommand{\labelitemii}{$\circ$}
+\renewcommand{\labelitemi}{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=*,labelsep=0mm]}
+\newcommand{\resumeHeadingSkillStart}{\begin{itemize}[leftmargin=*,itemsep=1.7mm, rightmargin=2ex]}
+\newcommand{\resumeItemListStart}{\begin{justify}\begin{itemize}[leftmargin=3ex, rightmargin=2ex, noitemsep,labelsep=1.2mm,itemsep=0mm]\small}
+
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}\vspace{2mm}}
+\newcommand{\resumeHeadingSkillEnd}{\end{itemize}\vspace{-2mm}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\end{justify}\vspace{-2mm}}
+\newcommand{\cvsection}[1]{%
+\vspace{2mm}
+\begin{tcolorbox}
+    \textbf{\large #1}
+\end{tcolorbox}
+    \vspace{-4mm}
+}
+
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}%
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X}%
+\newcolumntype{C}{>{\centering\arraybackslash}X}%
+%---- End of Packages and Functions ------
+
+%-------------------------------------------
+%%%%%%  CV STARTS HERE  %%%%%%%%%%%
+%%%%%% DEFINE ELEMENTS HERE %%%%%%%
+\newcommand{\name}{Vijay Kumar Bamini} % Your Name
+\newcommand{\program}{Bachelor of Technology} % Your Program
+\newcommand{\course}{Mechanical Engineering} % Your Program
+\newcommand{\roll}{23MEB0B32} % Your Roll No.
+\newcommand{\phone}{74166 82006} % Your Phone Number
+\newcommand{\emaila}{vijaykumarbamini@email.com} %Email 1
+\newcommand{\emailb}{bv23meb0b32@student.nitw.ac.in} %Email 2
+\newcommand{\github}{vijaybamini}
+\newcommand{\linkedinurl}{https://www.linkedin.com/in/vijay-kumar-bamini-3553b7362/}
+
+
+
+
+\begin{document}
+\fontfamily{cmr}\selectfont
+%----------HEADING-----------------
+
+
+\parbox{2.35cm}{%
+\IfFileExists{NITW_LOGO.png}
+  {\includegraphics[width=2cm,clip]{NITW_LOGO.png}}
+  {\rule{0pt}{2cm}}
+}
+\parbox{\dimexpr\linewidth-2.8cm\relax}{
+\begin{tabularx}{\linewidth}{L r} \\
+  \textbf{\Large \name} & {\raisebox{0.0\height}{\footnotesize \faPhone}\ +91 \phone}\\
+  {Roll No.: \roll} & \href{mailto:\emaila}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emaila}} \\
+  \program &  \href{mailto:\emailb}{\raisebox{0.0\height}{\footnotesize \faEnvelope}\ {\emailb}}\\
+   \course &  \href{https://github.com/\github}{\raisebox{0.0\height}{\footnotesize \faGithub}\ {\github}} \\
+  {National Institute of Technology, Warangal} & \href{\linkedinurl}{\raisebox{0.0\height}{\footnotesize \faLinkedin}\ {LinkedIn Profile}}
+\end{tabularx}
+}
+\vspace{1mm}
+
+% \parbox{3.0cm}{%
+% \flushright \includegraphics[width=2cm,clip]{nitp_logo.png}
+% }
+
+
+
+
+%-----------EDUCATION-----------
+\section{\textbf{Education}}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {National Institute of Technology, Warangal}{6.61}
+      {B.Tech in Mechanical Engineering}{2023 -- 2027}
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+%
+
+
+%-----------PROJECTS-----------------
+\section{\textbf{Projects}}
+\resumeSubHeadingListStart
+ \resumeProject
+      {Enterprise RAG Q\&A Assistant \,|\, Python, FastAPI, Ollama \,|\, \href{https://github.com/vijaybamini/HCL-PROJECT}{\faGithub\ GitHub}}
+      {Local question answering for enterprise documents}
+      {2026}
+      {}
+
+      \resumeItemListStart
+      \vspace{-2mm}
+        \item{Built a local question-answering app with a FastAPI backend and Streamlit interface for PDF, HTML, Markdown, and TXT documents.}
+        \item{Combined BM25 and ChromaDB semantic search with \texttt{nomic-embed-text} embeddings, Reciprocal Rank Fusion (RRF), and cross-encoder reranking.}
+        \item{Built a document ingestion pipeline using PyMuPDF and BeautifulSoup, with text cleaning, section-aware chunking, and metadata extraction.}
+        \item{Generated cited answers with Qwen 2.5 3B via Ollama, checked citation IDs against retrieved sources, and added LLM-assisted conflict detection and document version comparison.}
+    \resumeItemListEnd
+    \vspace{-5mm}
+
+ \resumeProject
+      {Neural Network-Based Inverse Kinematics Solver \,|\, MATLAB}
+      {Replicated and evaluated a BP neural-network approach for inverse kinematics of a 7-DOF upper-limb rehabilitation robot}
+      {2026}
+      {}
+
+      \resumeItemListStart
+      \vspace{-2mm}
+        \item{Developed a MATLAB inverse-kinematics solver that predicts seven joint angles from 12 end-effector pose features.}
+        \item{Implemented Denavit--Hartenberg forward kinematics and generated 1,000 joint-configuration/end-effector-pose samples.}
+        \item{Built a 12-hidden-neuron BP network with normalization and \texttt{tansig}/\texttt{purelin}; compared gradient-descent and LM training using RMSE.}
+        \item{Developed dexterity-based candidate selection using translational manipulability and DLS-refined inverse-kinematics solutions to improve pose accuracy.}
+        \item{Added a normalized joint-limit penalty and combined it with the dexterity objective to select accurate, high-manipulability configurations within joint-angle limits.}
+        \item{\textbf{Tools \& Technologies:} MATLAB, Neural Networks, Denavit--Hartenberg Parameters, Data Preprocessing, Numerical Optimization, Model Evaluation}
+    \resumeItemListEnd
+    \vspace{-2mm}
+    
+
+
+
+\resumeProject
+      {F2C -- Agricultural Supply Chain Marketplace \,|\, SIH } %Project Name
+      {Built a multilingual marketplace connecting farmers, bulk buyers, logistics providers, and agricultural service providers}
+      {2026 } %Event Dates
+      {}
+
+      \resumeItemListStart
+      \vspace{-2mm}
+        \item{Developed role-based React dashboards for farmer crop management, test-mode buyer checkout, logistics fleet management, and service-provider profiles.}
+        \item{Designed Supabase/PostgreSQL schemas, Row Level Security policies, storage, migrations, and RPC workflows for crops, orders, vehicle trips, and provider assignment.}
+        \item{Integrated frontend data-access modules with Supabase and backend quote/order APIs.}
+        \item{\textbf{Tools \& Technologies:} React, JavaScript, Supabase, PostgreSQL, REST APIs, Git, GitHub}
+    \resumeItemListEnd
+    \vspace{-2mm}
+   
+    \resumeProject
+      {Smart Dustbin Monitoring System -- Innovation Garage Hackathon \,|\, \href{https://github.com/vijaybamini/Dustbin-Monitoring-System}{\faGithub\ GitHub}} %Project Name
+      {Developed a web application to monitor real-time dustbin fill levels across multiple locations}
+      {2024 -- 2025} %Event Dates
+      {}
+
+      \resumeItemListStart
+      \vspace{-2mm}
+        \item{Built the winning solution at Innovation Garage Hackathon, securing 1st place among 30 teams.}
+        \item{Integrated Firebase Realtime Database, color-coded status indicators, and automated alerts for waste collection planning.}
+        \item{\textbf{Tools \& Technologies:} HTML, CSS, JavaScript, Firebase, Git, GitHub, Render}
+    \resumeItemListEnd
+    \vspace{-2mm}
+    
+      
+  \resumeSubHeadingListEnd
+\vspace{-5.5mm}
+
+
+
+%-----------Technical skills-----------------
+\section{\textbf{Technical Skills}}
+ \begin{itemize}[leftmargin=0.05in, label={}]
+    \small{\item{
+     \textbf{Languages}{: C++, Python, Java, JavaScript, SQL, MATLAB} \\
+     \textbf{Web}{: HTML, React, CSS} \\
+     \textbf{Backend}{: FastAPI, Supabase, PostgreSQL} \\
+     \textbf{AI}{: Machine Learning, Deep Learning, LLMs, Retrieval-Augmented Generation (RAG), LangChain} \\
+     \textbf{Tools}{: Git, GitHub, Render} \\
+     \textbf{Coursework}{: Data Structures \& Algorithms, Object-Oriented Programming, DBMS, OS} \\
+    }}
+ \end{itemize}
+ \vspace{-16pt}
+%-----------Achievements-----------------
+\section{\textbf{Achievements}}
+\vspace{-0.4mm}
+\resumeSubHeadingListStart
+\resumePOR{Innovation Garage Hackathon Winner}{}{} % Award
+    {secured 1st place among 30 teams for Smart Dustbin Monitoring System} % Event
+    {} %Event Year
+\resumePOR{Problem Solving }{}{} % Award
+    {Solved 300+ DSA problems across coding platforms} % Event
+    %Event Year
+    
+\resumeSubHeadingListEnd
+\vspace{-5mm}
+
+%-------------------------------------------
+\end{document}
